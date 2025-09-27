@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-06-15T10:44:08 IST" name="Default suite" finished-at="2025-06-15T10:45:00 IST" duration-ms="52369">
+    <groups>
+    </groups>
+    <test started-at="2025-06-15T10:44:08 IST" name="Default test" finished-at="2025-06-15T10:45:00 IST" duration-ms="52369">
+      <class name="greenCrt_practise_wings.Selectable_List">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:greenCrt_practise_wings.Selectable_List@7526515b]" started-at="2025-06-15T10:44:08 IST" name="setUp" finished-at="2025-06-15T10:44:33 IST" duration-ms="25486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="selectGrid()[pri:0, instance:greenCrt_practise_wings.Selectable_List@7526515b]" started-at="2025-06-15T10:44:33 IST" name="selectGrid" finished-at="2025-06-15T10:44:34 IST" duration-ms="568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectGrid -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:greenCrt_practise_wings.Selectable_List@7526515b]" started-at="2025-06-15T10:44:34 IST" name="tearDown" finished-at="2025-06-15T10:44:35 IST" duration-ms="717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:greenCrt_practise_wings.Selectable_List@7526515b]" started-at="2025-06-15T10:44:35 IST" name="setUp" finished-at="2025-06-15T10:44:59 IST" duration-ms="24445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="slectAll()[pri:0, instance:greenCrt_practise_wings.Selectable_List@7526515b]" started-at="2025-06-15T10:44:59 IST" name="slectAll" finished-at="2025-06-15T10:45:00 IST" duration-ms="381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- slectAll -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:greenCrt_practise_wings.Selectable_List@7526515b]" started-at="2025-06-15T10:45:00 IST" name="tearDown" finished-at="2025-06-15T10:45:00 IST" duration-ms="711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- greenCrt_practise_wings.Selectable_List -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
